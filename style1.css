@@ -1,0 +1,236 @@
+ body {background-color: #f8f9f9;
+        }
+        header {
+            background: #fff;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #e00707;
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        .nav-links a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #444;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .btn-signin {
+            border: 1px solid #0d47a1;
+            color: #0d47a1;
+            padding: 8px 20px;
+            border-radius: 8px;
+            background: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        /* Hero Section */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .hero-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .hero-text h1 {
+            font-size: 36px;
+            font-weight: 300;
+            color: #555;
+        }
+
+        .hero-text h1 span {
+            display: block;
+            font-size: 48px;
+            font-weight: 800;
+            color: #1a237e;
+        }
+
+        .trust-icons {
+            display: flex;
+            gap: 30px;
+            margin-top: 25px;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13px;
+            color: #777;
+        }
+
+        .promo-banner {
+            background: linear-gradient(135deg, #1a237e 0%, #0d47a1 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 450px;
+            position: relative;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .promo-banner h3 { font-size: 18px; margin-bottom: 10px; }
+        .promo-banner .price { font-size: 28px; color: #ffeb3b; font-weight: 900; }
+        .promo-banner .btn-view {
+            background: white;
+            color: #0d47a1;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+       
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #eef2f7;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            transition: 0.3s;
+            cursor: pointer;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card:hover {
+            box-shadow: 0 8px 15px rgba(0,0,0,0.05);
+            transform: translateY(-3px);
+        }
+
+        .badge {
+            font-size: 10px;
+            font-weight: bold;
+            color: #2e7d32;
+            background: #e8f5e9;
+            padding: 3px 8px;
+            border-radius: 4px;
+            align-self: flex-start;
+            margin-bottom: 15px;
+        }
+
+        .card-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .card-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #444;
+        }
+
+       
+        .view-all-container {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .btn-outline {
+            border: 1px solid #0d47a1;
+            color: #0d47a1;
+            padding: 12px 40px;
+            border-radius: 10px;
+            background: transparent;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .hero-flex { flex-direction: column; }
+            .promo-banner { margin-top: 30px; max-width: 100%; }
+            .product-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    
+.flippage {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 50px 100px; 
+    margin-top: 50px;
+}
+.flipcard {
+    width: 300px;
+    height: 350px;
+    perspective: 1000px;
+}
+
+.flipcard-inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flipcard:hover .flipcard-inner {
+   transform: rotateY(180deg); 
+}
+
+.flipcard-front, .flipcard-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(241, 239, 239, 0.3);
+    color: #eee;
+}
+
+.flipcard-front {
+    background: #f8f6f6;
+    color: white;
+    text-align: center;
+    background-size: cover;      
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.flipcard-back {
+    background: #fff;
+    transform: rotateY(180deg);
+}
+
+.vij , .har
+{
+    font-size: xx-large;
+    color: yellow;
+}
+
+.flipcard-front{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
