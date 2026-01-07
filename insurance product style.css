@@ -1,0 +1,77 @@
+/* Reset and General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    padding: 50px;
+}
+
+/* Menu Container */
+.insurance-menu {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual Column Styling */
+.menu-column {
+    flex: 1;
+    min-width: 280px;
+}
+
+/* Headers with Colors */
+.category-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.life-color { color: #2e60d6; }    /* Blue */
+.health-color { color: #e91e63; }  /* Pink/Red */
+.general-color { color: #5c6bc0; } /* Indigo */
+
+/* List Styling */
+.product-list {
+    list-style: none;
+}
+
+.product-list li {
+    margin-bottom: 12px;
+}
+
+.product-list li a {
+    text-decoration: none;
+    color: #666;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.product-list li a:hover {
+    color: #2e60d6;
+    text-decoration: underline;
+}
+
+/* Responsive for Tablets/Phones */
+@media (max-width: 768px) {
+    .menu-container {
+        flex-direction: column;
+    }
+}
